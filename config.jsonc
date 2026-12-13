@@ -1,0 +1,163 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/fastfetch/images/archlinux.png",
+    "width": 35,
+    "padding": {
+      "top": 2,
+      "left": 1,
+      "right": 2
+    }
+  },
+
+  "display": {
+    "separator": "  "
+  },
+  "modules": [
+
+    // Title
+    {
+      "type": "title",
+      "format": "{#1}╭───────────── {#}{user-name-colored}"
+    },
+
+    // System Information
+    {
+      "type": "custom",
+      "format": "{#1}│ {#}System Information"
+    },
+    {
+      "type": "os",
+      "key": "{#separator}│  {#keys}󰍹 OS"
+    },
+    {
+      "type": "kernel",
+      "key": "{#separator}│  {#keys}󰒋 Kernel"
+    },
+    {
+      "type": "uptime",
+      "key": "{#separator}│  {#keys}󰅐 Uptime"
+    },
+    {
+      "type": "command",
+      "key": "{#separator}│  {#keys}󰏖 Packages",
+      "text": "~/.cache/fastfetch/pkgcount.sh",
+    },
+    {
+      "type": "command",
+      "key": "{#separator}│  {#keys}󰅐 Age",
+      "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"
+    },
+    {
+      "type": "terminal",
+      "key": "{#separator}│  {#keys} Terminal"
+    },
+    {
+      "type": "custom",
+      "format": "{#1}│"
+    },
+
+    // Desktop Environment
+    {
+      "type": "custom",
+      "format": "{#1}│ {#}Desktop Environment"
+    },
+    {
+      "type": "de",
+      "key": "{#separator}│  {#keys}󰧨 DE"
+    },
+    {
+      "type": "wm",
+      "key": "{#separator}│  {#keys}󱂬 WM"
+    },
+    {
+      "type": "wmtheme",
+      "key": "{#separator}│  {#keys}󰉼 Theme"
+    },
+    {
+      "type": "display",
+      "key": "{#separator}│  {#keys}󰹑 Resolution"
+    },
+    {
+      "type": "shell",
+      "key": "{#separator}│  {#keys}󰞷 Shell"
+    },
+    {
+      "type": "terminalfont",
+      "key": "{#separator}│  {#keys}󰛖 Font"
+    },
+    {
+      "type": "custom",
+      "format": "{#1}│"
+    },
+
+    // Hardware Information
+    {
+      "type": "custom",
+      "format": "{#1}│ {#}Hardware Information"
+    },
+    {
+      "type": "cpu",
+      "key": "{#separator}│  {#keys}󰻠 CPU"
+    },
+    {
+      "type": "gpu",
+      "key": "{#separator}│  {#keys}󰢮 GPU"
+    },
+    {
+      "type": "memory",
+      "key": "{#separator}│  {#keys}󰍛 Memory"
+    },
+        {
+      "type": "swap",
+      "key": "{#separator}│  {#keys}󰍛 Swap"
+    },
+    {
+      "type": "disk",
+      "key": "{#separator}│  {#keys}󰋊 Disk (/)",
+      "folders": "/"
+    },
+        {
+      "type": "disk",
+      "key": "{#separator}│  {#keys}󰋊 Disk (/home)",
+      "folders": "/home"
+    },
+    {
+      "type": "custom",
+      "format": "{#1}│"
+    },
+
+    //Audio
+    {
+      "type": "custom",
+      "format": "{#1}│ {#}Audio Information"
+    },
+    {
+      "type": "sound",
+      "key": "{#separator}│  {#keys} Audio",
+    },
+    {
+      "type": "player",
+      "key": "{#separator}│  {#keys}󰥠 Player",
+    },
+    {
+      "type": "media",
+      "key": "{#separator}│  {#keys} Media",
+    },
+
+    // Colors
+    {
+      "type": "colors",
+      "key": "{#separator}│",
+      "symbol": "circle"
+    },
+
+    // Footer
+    {
+      "type": "custom",
+      "format": "{#1}╰───────────────────────────────╯"
+    }
+  ]
+}
