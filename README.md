@@ -2,7 +2,7 @@
 
 <img src="images/archlinux.png" width="140" alt="Arch Linux Logo"/>
 
-# fastfetch-config
+# Fastfetch-config with Arch logo
 
 **A clean, minimal Fastfetch configuration for Arch Linux**  
 
@@ -22,7 +22,7 @@
 
 | Dependency | Purpose |
 |---|---|
-| [fastfetch](https://github.com/fastfetch-cli/fastfetch) | The fetch tool itself |
+| [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | The fetch tool itself |
 | [Kitty terminal](https://sw.kovidgoyal.net/kitty/) | Image rendering via kitty protocol |
 | [Nerd Font](https://www.nerdfonts.com/) | Icon glyphs (e.g. JetBrainsMono Nerd Font) |
 
