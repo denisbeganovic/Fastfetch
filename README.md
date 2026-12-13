@@ -48,7 +48,3 @@ fastfetch
 ```
 
 ---
-
-## License
-
-MIT — use it, fork it, make it yours.
