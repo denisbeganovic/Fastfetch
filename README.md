@@ -31,19 +31,22 @@
 ## Installation
 
 ```bash
-# 1. Clone the repo
+# 1. Install Fastfetch, Kitty, and all Nerd Fonts in the Arch repository's `nerd-fonts` package group:
+sudo pacman -S fastfetch kitty nerd-fonts ( When prompted to choose packages from the `nerd-fonts` group, select all of them. )
+
+# 2. Clone the repo
 git clone https://github.com/denisbeganovic/Fastfetch.git
 
-# 2. Place files in fastfetch config directory
+# 3. Place files in fastfetch config directory
 mkdir -p ~/.config/fastfetch/images
 cp Fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc
 cp Fastfetch/images/archlinux.png ~/.config/fastfetch/images/archlinux.png
 
-# Make folder and copy pkgcount.sh
+# 4. Make folder and copy pkgcount.sh
 mkdir -p ~/.cache/fastfetch
 cp Fastfetch/pkgcount.sh  ~/.cache/fastfetch/pkgcount.sh
 
-# 3. Run it
+# 5. Run it
 fastfetch
 ```
 
