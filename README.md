@@ -22,9 +22,9 @@
 
 | Dependency | Purpose |
 |---|---|
-| [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | The fetch tool itself |
-| [Kitty terminal](https://sw.kovidgoyal.net/kitty/) | Image rendering via kitty protocol |
-| [Nerd Font](https://www.nerdfonts.com/) | Icon glyphs (e.g. JetBrainsMono Nerd Font) |
+| <a href="https://github.com/fastfetch-cli/fastfetch" target="_blank" rel="noopener noreferrer">Fastfetch</a> | The fetch tool itself |
+| <a href="https://sw.kovidgoyal.net/kitty/" target="_blank" rel="noopener noreferrer">Kitty terminal</a> | Image rendering via kitty protocol |
+| <a href="https://www.nerdfonts.com/" target="_blank" rel="noopener noreferrer">Nerd Font</a> | Icon glyphs (e.g. JetBrainsMono Nerd Font) |
 
 ---
 
